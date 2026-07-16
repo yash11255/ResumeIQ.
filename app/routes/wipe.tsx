@@ -4,8 +4,13 @@ import Navbar from "~/components/Navbar";
 import { useAppStore } from "~/lib/store";
 
 export const meta = () => ([
-    { title: "ResumeIQ | Manage Data" },
-    { name: 'description', content: 'Manage your stored resumes and feedback' },
+    { title: "ResumeIQ | Manage Data — IBM Bob" },
+    { name: 'description', content: 'Manage your stored resumes and AI feedback data — powered by IBM Bob.' },
+    { name: 'keywords', content: 'manage resumes, IBM Bob, resume data, delete resumes' },
+    { property: 'og:title', content: 'ResumeIQ | Manage Data — IBM Bob' },
+    { property: 'og:description', content: 'Manage your stored resumes and AI feedback data — powered by IBM Bob.' },
+    { name: 'twitter:title', content: 'ResumeIQ | Manage Data — IBM Bob' },
+    { name: 'twitter:description', content: 'Manage your stored resumes and AI feedback data — powered by IBM Bob.' },
 ])
 
 const WipeApp = () => {

@@ -33,6 +33,12 @@ ResumeIQ is a modern web application that leverages AI to analyze resumes, provi
 
 ---
 
+## 🤖 Built with IBM Bob
+
+This project was created entirely using **IBM Bob**, IBM's AI-powered software engineering assistant. IBM Bob handled architecture decisions, component implementation, API integration, and styling — enabling rapid full-stack development without sacrificing code quality.
+
+---
+
 ## 🛠️ Tech Stack
 
 - **React 19** & **TypeScript**

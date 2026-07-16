@@ -7,8 +7,13 @@ import {useEffect, useState} from "react";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "ResumeIQ" },
+    { title: "ResumeIQ — AI Resume Analyzer by IBM Bob" },
     { name: "description", content: "Smart feedback for your dream job!" },
+    { name: "keywords", content: "resume analyzer, AI resume, IBM Bob, job application, resume feedback" },
+    { property: "og:title", content: "ResumeIQ — AI Resume Analyzer by IBM Bob" },
+    { property: "og:description", content: "Smart feedback for your dream job!" },
+    { name: "twitter:title", content: "ResumeIQ — AI Resume Analyzer by IBM Bob" },
+    { name: "twitter:description", content: "Smart feedback for your dream job!" },
   ];
 }
 

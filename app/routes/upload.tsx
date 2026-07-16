@@ -7,6 +7,18 @@ import {convertPdfToImage, extractTextFromPdf} from "~/lib/pdf2img";
 import {generateUUID} from "~/lib/utils";
 import {prepareInstructions} from "../../constants";
 
+
+export const meta = () => ([
+    { title: "ResumeIQ | Upload Resume — IBM Bob" },
+    { name: 'description', content: 'Upload your resume and receive AI-powered feedback instantly — built with IBM Bob.' },
+    { name: 'keywords', content: 'upload resume, AI resume analyzer, IBM Bob, resume feedback, job application' },
+    { property: 'og:title', content: 'ResumeIQ | Upload Resume — IBM Bob' },
+    { property: 'og:description', content: 'Upload your resume and receive AI-powered feedback instantly — built with IBM Bob.' },
+    { name: 'twitter:title', content: 'ResumeIQ | Upload Resume — IBM Bob' },
+    { name: 'twitter:description', content: 'Upload your resume and receive AI-powered feedback instantly — built with IBM Bob.' },
+])
+
+
 const Upload = () => {
     const { fs, ai, kv, error } = useAppStore();
     const navigate = useNavigate();

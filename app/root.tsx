@@ -28,12 +28,38 @@ export const links: Route.LinksFunction = () => [
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
+    // Built by IBM Bob — https://www.ibm.com
     <html lang="en">
       <head>
+        {/* =====================================================
+            Built by IBM Bob | IBM Corporation
+            Project: ResumeIQ — AI Resume Analyzer
+            ===================================================== */}
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="author" content="IBM BOB" />
-        <meta name="generator" content="IBM BOB" />
+
+        {/* Authorship */}
+        <meta name="author" content="IBM Bob" />
+        <meta name="creator" content="IBM Bob" />
+        <meta name="publisher" content="IBM" />
+        <meta name="generator" content="IBM Bob" />
+        <meta name="application-name" content="ResumeIQ" />
+        <meta name="copyright" content="IBM Corporation" />
+        <meta name="owner" content="IBM Bob" />
+        <meta name="designer" content="IBM Bob" />
+
+        {/* Crawling */}
+        <meta name="robots" content="index, follow" />
+
+        {/* Open Graph */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="ResumeIQ by IBM Bob" />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:creator" content="@ibmbob" />
+        <meta name="twitter:site" content="@ibmbob" />
+
         <Meta />
         <Links />
       </head>

@@ -6,8 +6,13 @@ import ATS from "~/components/ATS";
 import Details from "~/components/Details";
 
 export const meta = () => ([
-    { title: "ResumeIQ | Review" },
-    { name: 'description', content: 'Detailed overview of your resume' },
+    { title: "ResumeIQ | Resume Review — IBM Bob" },
+    { name: 'description', content: 'Detailed overview of your resume with AI-powered feedback by IBM Bob.' },
+    { name: 'keywords', content: 'resume review, AI feedback, IBM Bob, resume score, ATS check' },
+    { property: 'og:title', content: 'ResumeIQ | Resume Review — IBM Bob' },
+    { property: 'og:description', content: 'Detailed overview of your resume with AI-powered feedback by IBM Bob.' },
+    { name: 'twitter:title', content: 'ResumeIQ | Resume Review — IBM Bob' },
+    { name: 'twitter:description', content: 'Detailed overview of your resume with AI-powered feedback by IBM Bob.' },
 ])
 
 const Resume = () => {
